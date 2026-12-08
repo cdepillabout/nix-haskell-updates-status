@@ -1,5 +1,5 @@
 ### [haskell-updates build report from hydra](https://hydra.nixos.org/jobset/nixpkgs/haskell-updates)
-*evaluation [1832258](https://hydra.nixos.org/eval/1832258) of nixpkgs commit [8822e9b](https://github.com/NixOS/nixpkgs/commits/8822e9b01b9cf73540e80ad07890aafb690d0000) as of 2026-12-06 06:35 UTC*
+*evaluation [1832258](https://hydra.nixos.org/eval/1832258) of nixpkgs commit [8822e9b](https://github.com/NixOS/nixpkgs/commits/8822e9b01b9cf73540e80ad07890aafb690d0000) as of 2026-12-08 01:35 UTC*
 
 🔴 **Branch not mergeable**
   * `mergeable` jobset failed.
@@ -674,13 +674,13 @@
 #### Unmaintained packages with failed dependency
 <details><summary>665 job(s) </summary>
 
-- [ ] [random](https://hydra.nixos.org/eval/1832258?filter=random)  ⤴️ 4240 | 10280
+- [ ] [random](https://hydra.nixos.org/eval/1832258?filter=random)  ⤴️ 4246 | 10280
   - [[🐧❗]](https://hydra.nixos.org/build/355805825) [haskell.packages.microhs](https://hydra.nixos.org/eval/1832258?filter=haskell.packages.microhs.random)
   - [[🐧✅]](https://hydra.nixos.org/build/355877340) [haskellPackages](https://hydra.nixos.org/eval/1832258?filter=haskellPackages.random)
   - [[🐧❗]](https://hydra.nixos.org/build/355879848) [pkgsMusl.haskellPackages](https://hydra.nixos.org/eval/1832258?filter=pkgsMusl.haskellPackages.random)
   - [[🐧✅]](https://hydra.nixos.org/build/355814397) [pkgsStatic.haskell.packages.native-bignum.ghc948](https://hydra.nixos.org/eval/1832258?filter=pkgsStatic.haskell.packages.native-bignum.ghc948.random)
   - [[🐧✅]](https://hydra.nixos.org/build/355879889) [pkgsStatic.haskellPackages](https://hydra.nixos.org/eval/1832258?filter=pkgsStatic.haskellPackages.random)
-- [ ] [lens](https://hydra.nixos.org/eval/1832258?filter=lens)  ⤴️ 1118 | 2748
+- [ ] [lens](https://hydra.nixos.org/eval/1832258?filter=lens)  ⤴️ 1124 | 2748
   - [[🐧✅]](https://hydra.nixos.org/build/355875784) [haskellPackages](https://hydra.nixos.org/eval/1832258?filter=haskellPackages.lens)
   - [[🐧❗]](https://hydra.nixos.org/build/355879892) [pkgsMusl.haskellPackages](https://hydra.nixos.org/eval/1832258?filter=pkgsMusl.haskellPackages.lens)
   - [[🐧✅]](https://hydra.nixos.org/build/355814431) [pkgsStatic.haskell.packages.native-bignum.ghc948](https://hydra.nixos.org/eval/1832258?filter=pkgsStatic.haskell.packages.native-bignum.ghc948.lens)
@@ -1369,9 +1369,7 @@
 [text-format](https://packdeps.haskellers.com/reverse/text-format) ⤴️ 27  
 [either-unwrap](https://packdeps.haskellers.com/reverse/either-unwrap) ⤴️ 26  
 [pcre-heavy](https://packdeps.haskellers.com/reverse/pcre-heavy) ⤴️ 26  
-[checked-literals](https://packdeps.haskellers.com/reverse/checked-literals) ⤴️ 25  
 [crypto-numbers](https://packdeps.haskellers.com/reverse/crypto-numbers) ⤴️ 25  
-[clash-prelude](https://packdeps.haskellers.com/reverse/clash-prelude) ⤴️ 24  
 [openai](https://packdeps.haskellers.com/reverse/openai) ⤴️ 24  
 [regexpr](https://packdeps.haskellers.com/reverse/regexpr) ⤴️ 23  
 [Crypto](https://packdeps.haskellers.com/reverse/Crypto) ⤴️ 22  
@@ -1394,6 +1392,8 @@
 [http2-grpc-types](https://packdeps.haskellers.com/reverse/http2-grpc-types) ⤴️ 19  
 [hw-balancedparens](https://packdeps.haskellers.com/reverse/hw-balancedparens) ⤴️ 19  
 [ixset](https://packdeps.haskellers.com/reverse/ixset) ⤴️ 19  
+[mmsyn2](https://packdeps.haskellers.com/reverse/mmsyn2) ⤴️ 19  
+[wx](https://packdeps.haskellers.com/reverse/wx) ⤴️ 19  
 </details>
 
 
