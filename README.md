@@ -1,5 +1,5 @@
 ### [haskell-updates build report from hydra](https://hydra.nixos.org/jobset/nixpkgs/haskell-updates)
-*evaluation [1832844](https://hydra.nixos.org/eval/1832844) of nixpkgs commit [07ad30f](https://github.com/NixOS/nixpkgs/commits/07ad30fcd033f224d5ff32cd72f60a36e5a49241) as of 2026-12-17 21:54 UTC*
+*evaluation [1832844](https://hydra.nixos.org/eval/1832844) of nixpkgs commit [07ad30f](https://github.com/NixOS/nixpkgs/commits/07ad30fcd033f224d5ff32cd72f60a36e5a49241) as of 2026-12-18 04:37 UTC*
 
 🔴 **Branch not mergeable**
   * `mergeable` jobset failed.
@@ -708,7 +708,7 @@
 #### Unmaintained packages with failed dependency
 <details><summary>644 job(s) </summary>
 
-- [ ] [random](https://hydra.nixos.org/eval/1832844?filter=random)  ⤴️ 4246 | 10280
+- [ ] [random](https://hydra.nixos.org/eval/1832844?filter=random)  ⤴️ 4247 | 10280
   - [[🐧✅]](https://hydra.nixos.org/build/357596714) [haskell.packages.microhs](https://hydra.nixos.org/eval/1832844?filter=haskell.packages.microhs.random)
   - [[🐧✅]](https://hydra.nixos.org/build/357602743) [haskellPackages](https://hydra.nixos.org/eval/1832844?filter=haskellPackages.random)
   - [[🐧❗]](https://hydra.nixos.org/build/357605275) [pkgsMusl.haskellPackages](https://hydra.nixos.org/eval/1832844?filter=pkgsMusl.haskellPackages.random)
@@ -1367,7 +1367,7 @@
 [syb-with-class](https://packdeps.haskellers.com/reverse/syb-with-class) ⤴️ 42  
 [MonadCatchIO-transformers](https://packdeps.haskellers.com/reverse/MonadCatchIO-transformers) ⤴️ 41  
 [TypeCompose](https://packdeps.haskellers.com/reverse/TypeCompose) ⤴️ 41  
-[regex-pcre](https://packdeps.haskellers.com/reverse/regex-pcre) ⤴️ 39  
+[regex-pcre](https://packdeps.haskellers.com/reverse/regex-pcre) ⤴️ 38  
 [PrimitiveArray](https://packdeps.haskellers.com/reverse/PrimitiveArray) ⤴️ 35  
 [crypto-random](https://packdeps.haskellers.com/reverse/crypto-random) ⤴️ 35  
 [validation](https://packdeps.haskellers.com/reverse/validation) ⤴️ 34  
