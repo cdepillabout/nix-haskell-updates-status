@@ -1,5 +1,5 @@
 ### [haskell-updates build report from hydra](https://hydra.nixos.org/jobset/nixpkgs/haskell-updates)
-*evaluation [1832844](https://hydra.nixos.org/eval/1832844) of nixpkgs commit [07ad30f](https://github.com/NixOS/nixpkgs/commits/07ad30fcd033f224d5ff32cd72f60a36e5a49241) as of 2026-12-18 04:37 UTC*
+*evaluation [1832844](https://hydra.nixos.org/eval/1832844) of nixpkgs commit [07ad30f](https://github.com/NixOS/nixpkgs/commits/07ad30fcd033f224d5ff32cd72f60a36e5a49241) as of 2026-12-18 12:14 UTC*
 
 🔴 **Branch not mergeable**
   * `mergeable` jobset failed.
