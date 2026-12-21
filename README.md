@@ -1,14 +1,14 @@
 ### [haskell-updates build report from hydra](https://hydra.nixos.org/jobset/nixpkgs/haskell-updates)
-*evaluation [1833141](https://hydra.nixos.org/eval/1833141) of nixpkgs commit [5f85e12](https://github.com/NixOS/nixpkgs/commits/5f85e121e9fe255de8526b39bf5d2da851768734) as of 2026-12-20 17:01 UTC*
+*evaluation [1833141](https://hydra.nixos.org/eval/1833141) of nixpkgs commit [5f85e12](https://github.com/NixOS/nixpkgs/commits/5f85e121e9fe255de8526b39bf5d2da851768734) as of 2026-12-21 04:44 UTC*
 
 🟡 **Potential issues** (and possibly [evaluation errors](https://hydra.nixos.org/jobset/nixpkgs/haskell-updates))
   * `maintained` jobset failed.
 
 #### Build summary
 
- | Platform | Failed ❌ | DependencyFailed ❗ | TimedOut ⌛🚫 | HydraFailure 🚧 | Unfinished ⏳ | Success ✅ | 
- | --- | --- | --- | --- | --- | --- | --- | 
- | [x86_64-linux 🐧](https://hydra.nixos.org/eval/1833141?filter=.x86_64-linux) | 556 | 491 | 1 | 1 | 1 | 7705 | 
+ | Platform | Failed ❌ | DependencyFailed ❗ | TimedOut ⌛🚫 | HydraFailure 🚧 | Success ✅ | 
+ | --- | --- | --- | --- | --- | --- | 
+ | [x86_64-linux 🐧](https://hydra.nixos.org/eval/1833141?filter=.x86_64-linux) | 556 | 491 | 1 | 1 | 7705 | 
 #### Maintained Linux packages with build failure
 - [ ] [[🐧❌]](https://hydra.nixos.org/build/357875012) [agdaPackages._1lab](https://hydra.nixos.org/eval/1833141?filter=agdaPackages._1lab) @ncfavier
 - [ ] [agda2hs](https://hydra.nixos.org/eval/1833141?filter=agda2hs) @ncfavier
@@ -252,9 +252,6 @@
   - [[🐧✅]](https://hydra.nixos.org/build/357883818) [toplevel](https://hydra.nixos.org/eval/1833141?filter=nix-tree)
   - [[🐧❗]](https://hydra.nixos.org/build/357997740) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833141?filter=haskell.packages.ghc9142.nix-tree)
   - [[🐧✅]](https://hydra.nixos.org/build/357880472) [haskellPackages](https://hydra.nixos.org/eval/1833141?filter=haskellPackages.nix-tree)
-- [ ] [postgres-websockets](https://hydra.nixos.org/eval/1833141?filter=postgres-websockets) @wolfgangwalther
-  - [[🐧❗]](https://hydra.nixos.org/build/357997747) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833141?filter=haskell.packages.ghc9142.postgres-websockets)
-  - [[🐧❗]](https://hydra.nixos.org/build/357891607) [haskellPackages](https://hydra.nixos.org/eval/1833141?filter=haskellPackages.postgres-websockets)
 - [ ] [postgrest](https://hydra.nixos.org/eval/1833141?filter=postgrest) @wolfgangwalther
   - [[🐧❗]](https://hydra.nixos.org/build/357997857) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833141?filter=haskell.packages.ghc9142.postgrest)
   - [[🐧✅]](https://hydra.nixos.org/build/357891640) [haskellPackages](https://hydra.nixos.org/eval/1833141?filter=haskellPackages.postgrest)
@@ -860,7 +857,7 @@
 </details>
 
 #### Unmaintained packages with failed dependency
-<details><summary>457 job(s) </summary>
+<details><summary>460 job(s) </summary>
 
 - [ ] [microlens](https://hydra.nixos.org/eval/1833141?filter=microlens)  ⤴️ 624 | 1217
   - [[🐧✅]](https://hydra.nixos.org/build/357880071) [haskellPackages](https://hydra.nixos.org/eval/1833141?filter=haskellPackages.microlens)
@@ -1225,6 +1222,9 @@
 - [ ] [[🐧❗]](https://hydra.nixos.org/build/357881023) [haskellPackages.polytropos-quickcheck](https://hydra.nixos.org/eval/1833141?filter=haskellPackages.polytropos-quickcheck) 
 - [ ] [[🐧❗]](https://hydra.nixos.org/build/357881006) [haskellPackages.polytropos-reader-soup](https://hydra.nixos.org/eval/1833141?filter=haskellPackages.polytropos-reader-soup) 
 - [ ] [[🐧❗]](https://hydra.nixos.org/build/357880992) [haskellPackages.poppy-codegen](https://hydra.nixos.org/eval/1833141?filter=haskellPackages.poppy-codegen) 
+- [ ] [postgres-websockets](https://hydra.nixos.org/eval/1833141?filter=postgres-websockets) 
+  - [[🐧❗]](https://hydra.nixos.org/build/357997747) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833141?filter=haskell.packages.ghc9142.postgres-websockets)
+  - [[🐧❗]](https://hydra.nixos.org/build/357891607) [haskellPackages](https://hydra.nixos.org/eval/1833141?filter=haskellPackages.postgres-websockets)
 - [ ] [[🐧❗]](https://hydra.nixos.org/build/357881059) [haskellPackages.pqi-native](https://hydra.nixos.org/eval/1833141?filter=haskellPackages.pqi-native) 
 - [ ] [[🐧❗]](https://hydra.nixos.org/build/357881166) [haskellPackages.prodapi-pg](https://hydra.nixos.org/eval/1833141?filter=haskellPackages.prodapi-pg) 
 - [ ] [[🐧❗]](https://hydra.nixos.org/build/357881163) [haskellPackages.profiterole](https://hydra.nixos.org/eval/1833141?filter=haskellPackages.profiterole) 
