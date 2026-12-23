@@ -1,5 +1,5 @@
 ### [haskell-updates build report from hydra](https://hydra.nixos.org/jobset/nixpkgs/haskell-updates)
-*evaluation [1833180](https://hydra.nixos.org/eval/1833180) of nixpkgs commit [aa04202](https://github.com/NixOS/nixpkgs/commits/aa04202a0bfb473e8f57af81353564152b44b342) as of 2026-12-22 22:51 UTC*
+*evaluation [1833180](https://hydra.nixos.org/eval/1833180) of nixpkgs commit [aa04202](https://github.com/NixOS/nixpkgs/commits/aa04202a0bfb473e8f57af81353564152b44b342) as of 2026-12-23 05:21 UTC*
 
 🟡 **Potential issues** (and possibly [evaluation errors](https://hydra.nixos.org/jobset/nixpkgs/haskell-updates))
   * `maintained` jobset failed.
