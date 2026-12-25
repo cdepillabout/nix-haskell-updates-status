@@ -1,23 +1,65 @@
 ### [haskell-updates build report from hydra](https://hydra.nixos.org/jobset/nixpkgs/haskell-updates)
-*evaluation [1833364](https://hydra.nixos.org/eval/1833364) of nixpkgs commit [39ace22](https://github.com/NixOS/nixpkgs/commits/39ace2284c09af6e6dbf7a6324b05370247d13df) as of 2026-12-25 13:21 UTC*
+*evaluation [1833364](https://hydra.nixos.org/eval/1833364) of nixpkgs commit [39ace22](https://github.com/NixOS/nixpkgs/commits/39ace2284c09af6e6dbf7a6324b05370247d13df) as of 2026-12-25 22:37 UTC*
 
 🔴 **Branch not mergeable**
   * Too many outstanding jobs on x86_64-linux.
+  * `maintained` jobset failed.
   * `mergeable` jobset is not finished.
-  * `maintained` jobset is not finished.
 
 #### Build summary
 
- | Platform | Failed ❌ | DependencyFailed ❗ | Unfinished ⏳ | Success ✅ | 
- | --- | --- | --- | --- | --- | 
- | [x86_64-linux 🐧](https://hydra.nixos.org/eval/1833364?filter=.x86_64-linux) | 1 | 23 | 7330 | 772 | 
+ | Platform | Failed ❌ | DependencyFailed ❗ | HydraFailure 🚧 | Unfinished ⏳ | Success ✅ | 
+ | --- | --- | --- | --- | --- | --- | 
+ | [x86_64-linux 🐧](https://hydra.nixos.org/eval/1833364?filter=.x86_64-linux) | 23 | 158 | 1 | 6184 | 1818 | 
+#### Maintained Linux packages with build failure
+- [ ] [duckdb-ffi](https://hydra.nixos.org/eval/1833364?filter=duckdb-ffi) @Ai-Ya-Ya
+  - [[🐧❌]](https://hydra.nixos.org/build/358805290) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.duckdb-ffi)
+  - [[🐧❌]](https://hydra.nixos.org/build/358807915) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.duckdb-ffi)
+- [ ] [hnix-store-core_0_9_0_0](https://hydra.nixos.org/eval/1833364?filter=hnix-store-core_0_9_0_0) @sorki
+  - [[🐧❌]](https://hydra.nixos.org/build/358805370) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.hnix-store-core_0_9_0_0)
+  - [[🐧✅]](https://hydra.nixos.org/build/358809236) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hnix-store-core_0_9_0_0)
+- [ ] [synthesizer-core](https://hydra.nixos.org/eval/1833364?filter=synthesizer-core) @thielema
+  - [[🐧❌]](https://hydra.nixos.org/build/358805565) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.synthesizer-core)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358812629) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.synthesizer-core)
 #### Maintained Linux packages with failed dependency
+- [ ] [Agda](https://hydra.nixos.org/eval/1833364?filter=Agda) @iblech @ncfavier @turion
+  - [[🐧❗]](https://hydra.nixos.org/build/358805230) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.Agda)
+  - [[🐧✅]](https://hydra.nixos.org/build/358805726) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.Agda)
+- [ ] [agda2hs](https://hydra.nixos.org/eval/1833364?filter=agda2hs) @ncfavier
+  - [[🐧❗]](https://hydra.nixos.org/build/358805239) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.agda2hs)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358806176) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.agda2hs)
+- [ ] [align-audio](https://hydra.nixos.org/eval/1833364?filter=align-audio) @thielema
+  - [[🐧❗]](https://hydra.nixos.org/build/358805228) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.align-audio)
+  - [[🐧❗]](https://hydra.nixos.org/build/358806281) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.align-audio)
+- [ ] [beam-duckdb](https://hydra.nixos.org/eval/1833364?filter=beam-duckdb) @Ai-Ya-Ya
+  - [[🐧❗]](https://hydra.nixos.org/build/358805251) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.beam-duckdb)
+  - [[🐧❗]](https://hydra.nixos.org/build/358806851) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.beam-duckdb)
+- [ ] [blockfrost-client](https://hydra.nixos.org/eval/1833364?filter=blockfrost-client) @sorki
+  - [[🐧❗]](https://hydra.nixos.org/build/358805341) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.blockfrost-client)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358806987) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.blockfrost-client)
+- [ ] [cachix](https://hydra.nixos.org/eval/1833364?filter=cachix) @domenkozar
+  - [[🐧⏳]](https://hydra.nixos.org/build/358805153) [toplevel](https://hydra.nixos.org/eval/1833364?filter=cachix)
+  - [[🐧❗]](https://hydra.nixos.org/build/358805387) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.cachix)
+  - [[🐧✅]](https://hydra.nixos.org/build/358807129) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.cachix)
 - [ ] [diagrams](https://hydra.nixos.org/eval/1833364?filter=diagrams) @sternenseemann
   - [[🐧❗]](https://hydra.nixos.org/build/358805353) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.diagrams)
-  - [[🐧⏳]](https://hydra.nixos.org/build/358807778) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.diagrams)
+  - [[🐧✅]](https://hydra.nixos.org/build/358807778) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.diagrams)
+- [ ] [duckdb-simple](https://hydra.nixos.org/eval/1833364?filter=duckdb-simple) @Ai-Ya-Ya
+  - [[🐧❗]](https://hydra.nixos.org/build/358805291) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.duckdb-simple)
+  - [[🐧❗]](https://hydra.nixos.org/build/358807918) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.duckdb-simple)
+- [ ] [duckling](https://hydra.nixos.org/eval/1833364?filter=duckling) @charludo
+  - [[🐧❗]](https://hydra.nixos.org/build/358805328) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.duckling)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358807941) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.duckling)
 - [ ] [essence-of-live-coding-gloss](https://hydra.nixos.org/eval/1833364?filter=essence-of-live-coding-gloss) @turion
   - [[🐧❗]](https://hydra.nixos.org/build/358805355) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.essence-of-live-coding-gloss)
   - [[🐧⏳]](https://hydra.nixos.org/build/358808072) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.essence-of-live-coding-gloss)
+- [ ] [futhark](https://hydra.nixos.org/eval/1833364?filter=futhark) @athas
+  - [[🐧⏳]](https://hydra.nixos.org/build/358805121) [toplevel](https://hydra.nixos.org/eval/1833364?filter=futhark)
+  - [[🐧❗]](https://hydra.nixos.org/build/358805379) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.futhark)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358808368) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.futhark)
+- [ ] [gcodehs](https://hydra.nixos.org/eval/1833364?filter=gcodehs) @sorki
+  - [[🐧❗]](https://hydra.nixos.org/build/358805345) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.gcodehs)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358808410) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.gcodehs)
 - [ ] [ghc910](https://hydra.nixos.org/eval/1833364?filter=ghc910) @cdepillabout @guibou @maralorn @sternenseemann @wolfgangwalther
   - [[🐧✅]](https://hydra.nixos.org/build/358805108) [haskell.compiler](https://hydra.nixos.org/eval/1833364?filter=haskell.compiler.ghc910)
   - [[🐧⏳]](https://hydra.nixos.org/build/358805129) [haskell.compiler.native-bignum](https://hydra.nixos.org/eval/1833364?filter=haskell.compiler.native-bignum.ghc910)
@@ -50,12 +92,12 @@
   - [[🐧❗]](https://hydra.nixos.org/build/358813794) [pkgsMusl.haskell.compiler.native-bignum](https://hydra.nixos.org/eval/1833364?filter=pkgsMusl.haskell.compiler.native-bignum.ghc9142)
 - [ ] [ghc94](https://hydra.nixos.org/eval/1833364?filter=ghc94) @cdepillabout @guibou @maralorn @sternenseemann @wolfgangwalther
   - [[🐧✅]](https://hydra.nixos.org/build/358805114) [haskell.compiler](https://hydra.nixos.org/eval/1833364?filter=haskell.compiler.ghc94)
-  - [[🐧⏳]](https://hydra.nixos.org/build/358805135) [haskell.compiler.native-bignum](https://hydra.nixos.org/eval/1833364?filter=haskell.compiler.native-bignum.ghc94)
+  - [[🐧✅]](https://hydra.nixos.org/build/358805135) [haskell.compiler.native-bignum](https://hydra.nixos.org/eval/1833364?filter=haskell.compiler.native-bignum.ghc94)
   - [[🐧❗]](https://hydra.nixos.org/build/358813739) [pkgsMusl.haskell.compiler](https://hydra.nixos.org/eval/1833364?filter=pkgsMusl.haskell.compiler.ghc94)
   - [[🐧❗]](https://hydra.nixos.org/build/358813750) [pkgsMusl.haskell.compiler.native-bignum](https://hydra.nixos.org/eval/1833364?filter=pkgsMusl.haskell.compiler.native-bignum.ghc94)
 - [ ] [ghc948](https://hydra.nixos.org/eval/1833364?filter=ghc948) @cdepillabout @guibou @maralorn @sternenseemann @wolfgangwalther
   - [[🐧✅]](https://hydra.nixos.org/build/358805115) [haskell.compiler](https://hydra.nixos.org/eval/1833364?filter=haskell.compiler.ghc948)
-  - [[🐧⏳]](https://hydra.nixos.org/build/358805136) [haskell.compiler.native-bignum](https://hydra.nixos.org/eval/1833364?filter=haskell.compiler.native-bignum.ghc948)
+  - [[🐧✅]](https://hydra.nixos.org/build/358805136) [haskell.compiler.native-bignum](https://hydra.nixos.org/eval/1833364?filter=haskell.compiler.native-bignum.ghc948)
   - [[🐧⏳]](https://hydra.nixos.org/build/358813715) [pkgsCross.aarch64-multiplatform.haskell.compiler](https://hydra.nixos.org/eval/1833364?filter=pkgsCross.aarch64-multiplatform.haskell.compiler.ghc948)
   - [[🐧⏳]](https://hydra.nixos.org/build/358813735) [pkgsCross.riscv64.haskell.compiler](https://hydra.nixos.org/eval/1833364?filter=pkgsCross.riscv64.haskell.compiler.ghc948)
   - [[🐧❗]](https://hydra.nixos.org/build/358813740) [pkgsMusl.haskell.compiler](https://hydra.nixos.org/eval/1833364?filter=pkgsMusl.haskell.compiler.ghc948)
@@ -81,12 +123,16 @@
   - [[🐧❗]](https://hydra.nixos.org/build/358813744) [pkgsMusl.haskell.compiler](https://hydra.nixos.org/eval/1833364?filter=pkgsMusl.haskell.compiler.ghc984)
   - [[🐧❗]](https://hydra.nixos.org/build/358813757) [pkgsMusl.haskell.compiler.native-bignum](https://hydra.nixos.org/eval/1833364?filter=pkgsMusl.haskell.compiler.native-bignum.ghc984)
 - [ ] [ghcHEAD](https://hydra.nixos.org/eval/1833364?filter=ghcHEAD) @cdepillabout @guibou @maralorn @sternenseemann @wolfgangwalther
-  - [[🐧⏳]](https://hydra.nixos.org/build/358805134) [haskell.compiler](https://hydra.nixos.org/eval/1833364?filter=haskell.compiler.ghcHEAD)
+  - [[🐧✅]](https://hydra.nixos.org/build/358805134) [haskell.compiler](https://hydra.nixos.org/eval/1833364?filter=haskell.compiler.ghcHEAD)
   - [[🐧⏳]](https://hydra.nixos.org/build/358805139) [haskell.compiler.native-bignum](https://hydra.nixos.org/eval/1833364?filter=haskell.compiler.native-bignum.ghcHEAD)
   - [[🐧❗]](https://hydra.nixos.org/build/358813763) [pkgsMusl.haskell.compiler](https://hydra.nixos.org/eval/1833364?filter=pkgsMusl.haskell.compiler.ghcHEAD)
   - [[🐧❗]](https://hydra.nixos.org/build/358813768) [pkgsMusl.haskell.compiler.native-bignum](https://hydra.nixos.org/eval/1833364?filter=pkgsMusl.haskell.compiler.native-bignum.ghcHEAD)
+- [ ] [gitit](https://hydra.nixos.org/eval/1833364?filter=gitit) @sternenseemann
+  - [[🐧❗]](https://hydra.nixos.org/build/358805151) [toplevel](https://hydra.nixos.org/eval/1833364?filter=gitit)
+  - [[🐧❗]](https://hydra.nixos.org/build/358805389) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.gitit)
+  - [[🐧❗]](https://hydra.nixos.org/build/358808644) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.gitit)
 - [ ] [hello](https://hydra.nixos.org/eval/1833364?filter=hello) @cdepillabout @guibou @maralorn @sternenseemann @wolfgangwalther
-  - [[🐧⏳]](https://hydra.nixos.org/build/358809100) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hello)
+  - [[🐧✅]](https://hydra.nixos.org/build/358809100) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hello)
   - [[🐧⏳]](https://hydra.nixos.org/build/358813721) [pkgsCross.aarch64-multiplatform.haskellPackages](https://hydra.nixos.org/eval/1833364?filter=pkgsCross.aarch64-multiplatform.haskellPackages.hello)
   - [[🐧⏳]](https://hydra.nixos.org/build/358813726) [pkgsCross.ghcjs.haskell.packages.ghc912](https://hydra.nixos.org/eval/1833364?filter=pkgsCross.ghcjs.haskell.packages.ghc912.hello)
   - [[🐧⏳]](https://hydra.nixos.org/build/358813728) [pkgsCross.ghcjs.haskell.packages.ghcHEAD](https://hydra.nixos.org/eval/1833364?filter=pkgsCross.ghcjs.haskell.packages.ghcHEAD.hello)
@@ -95,14 +141,113 @@
   - [[🐧⏳]](https://hydra.nixos.org/build/358813762) [pkgsStatic.haskell.packages.native-bignum.ghc948](https://hydra.nixos.org/eval/1833364?filter=pkgsStatic.haskell.packages.native-bignum.ghc948.hello)
   - [[🐧⏳]](https://hydra.nixos.org/build/358813819) [pkgsStatic.haskellPackages](https://hydra.nixos.org/eval/1833364?filter=pkgsStatic.haskellPackages.hello)
   - [[🐧⏳]](https://hydra.nixos.org/build/358813822) [tests.haskell.ghcWithPackages](https://hydra.nixos.org/eval/1833364?filter=tests.haskell.ghcWithPackages.hello)
+- [ ] [hmm-lapack](https://hydra.nixos.org/eval/1833364?filter=hmm-lapack) @thielema
+  - [[🐧❗]](https://hydra.nixos.org/build/358805380) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.hmm-lapack)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358809285) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hmm-lapack)
+- [ ] [hnix](https://hydra.nixos.org/eval/1833364?filter=hnix) @sorki
+  - [[🐧❗]](https://hydra.nixos.org/build/358805392) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.hnix)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358809237) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hnix)
+- [ ] [hnix-store-core](https://hydra.nixos.org/eval/1833364?filter=hnix-store-core) @sorki
+  - [[🐧❗]](https://hydra.nixos.org/build/358805372) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.hnix-store-core)
+  - [[🐧✅]](https://hydra.nixos.org/build/358809234) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hnix-store-core)
+- [ ] [hnix-store-remote](https://hydra.nixos.org/eval/1833364?filter=hnix-store-remote) @sorki
+  - [[🐧❗]](https://hydra.nixos.org/build/358805378) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.hnix-store-remote)
+  - [[🐧✅]](https://hydra.nixos.org/build/358809239) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hnix-store-remote)
+- [ ] [lapack](https://hydra.nixos.org/eval/1833364?filter=lapack) @thielema
+  - [[🐧❗]](https://hydra.nixos.org/build/358805409) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.lapack)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358809910) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.lapack)
+- [ ] [lapack-hmatrix](https://hydra.nixos.org/eval/1833364?filter=lapack-hmatrix) @thielema
+  - [[🐧❗]](https://hydra.nixos.org/build/358805429) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.lapack-hmatrix)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358809922) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.lapack-hmatrix)
+- [ ] [linear-circuit](https://hydra.nixos.org/eval/1833364?filter=linear-circuit) @thielema
+  - [[🐧❗]](https://hydra.nixos.org/build/358805432) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.linear-circuit)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358810036) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.linear-circuit)
+- [ ] [liquid-fixpoint](https://hydra.nixos.org/eval/1833364?filter=liquid-fixpoint) @ulysses4ever
+  - [[🐧❗]](https://hydra.nixos.org/build/358805443) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.liquid-fixpoint)
+  - [[🐧✅]](https://hydra.nixos.org/build/358810201) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.liquid-fixpoint)
+- [ ] [liquidhaskell](https://hydra.nixos.org/eval/1833364?filter=liquidhaskell) @ulysses4ever
+  - [[🐧❗]](https://hydra.nixos.org/build/358805476) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.liquidhaskell)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358810207) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.liquidhaskell)
+- [ ] [liquidhaskell-boot](https://hydra.nixos.org/eval/1833364?filter=liquidhaskell-boot) @ulysses4ever
+  - [[🐧❗]](https://hydra.nixos.org/build/358805475) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.liquidhaskell-boot)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358810204) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.liquidhaskell-boot)
+- [ ] [magico](https://hydra.nixos.org/eval/1833364?filter=magico) @thielema
+  - [[🐧❗]](https://hydra.nixos.org/build/358805439) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.magico)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358810168) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.magico)
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358813760) [maintained](https://hydra.nixos.org/eval/1833364?filter=maintained) @cdepillabout @maralorn @sternenseemann @wolfgangwalther
 - [ ] [[🐧❗]](https://hydra.nixos.org/build/358813759) [maintained-next](https://hydra.nixos.org/eval/1833364?filter=maintained-next) @cdepillabout @maralorn @sternenseemann @wolfgangwalther
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358813719) [mergeable-next](https://hydra.nixos.org/eval/1833364?filter=mergeable-next) @cdepillabout @maralorn @sternenseemann @wolfgangwalther
 - [ ] [midi-music-box](https://hydra.nixos.org/eval/1833364?filter=midi-music-box) @thielema
   - [[🐧❗]](https://hydra.nixos.org/build/358805450) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.midi-music-box)
   - [[🐧⏳]](https://hydra.nixos.org/build/358810348) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.midi-music-box)
+- [ ] [minio-hs](https://hydra.nixos.org/eval/1833364?filter=minio-hs) @mpscholten
+  - [[🐧❗]](https://hydra.nixos.org/build/358805455) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.minio-hs)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358810307) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.minio-hs)
 - [ ] [[🐧❗]](https://hydra.nixos.org/build/358813773) [muslGHCs](https://hydra.nixos.org/eval/1833364?filter=muslGHCs) @nh2
+- [ ] [nix-tree](https://hydra.nixos.org/eval/1833364?filter=nix-tree) @utdemir
+  - [[🐧⏳]](https://hydra.nixos.org/build/358813706) [toplevel](https://hydra.nixos.org/eval/1833364?filter=nix-tree)
+  - [[🐧❗]](https://hydra.nixos.org/build/358805483) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.nix-tree)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358810630) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.nix-tree)
+- [ ] [postgrest](https://hydra.nixos.org/eval/1833364?filter=postgrest) @wolfgangwalther
+  - [[🐧❗]](https://hydra.nixos.org/build/358805647) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.postgrest)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358811377) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.postgrest)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358813828) [pkgsStatic.haskellPackages](https://hydra.nixos.org/eval/1833364?filter=pkgsStatic.haskellPackages.postgrest)
+- [ ] [proto-lens-arbitrary](https://hydra.nixos.org/eval/1833364?filter=proto-lens-arbitrary) @alexfmpe
+  - [[🐧❗]](https://hydra.nixos.org/build/358805503) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.proto-lens-arbitrary)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358811279) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.proto-lens-arbitrary)
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358813752) [pkgsCross.ghcjs.haskell.packages.ghc912.reflex-dom](https://hydra.nixos.org/eval/1833364?filter=pkgsCross.ghcjs.haskell.packages.ghc912.reflex-dom) @maralorn
+- [ ] [resistor-cube](https://hydra.nixos.org/eval/1833364?filter=resistor-cube) @thielema
+  - [[🐧❗]](https://hydra.nixos.org/build/358805548) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.resistor-cube)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358811626) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.resistor-cube)
+- [ ] [sound-collage](https://hydra.nixos.org/eval/1833364?filter=sound-collage) @thielema
+  - [[🐧❗]](https://hydra.nixos.org/build/358805580) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.sound-collage)
+  - [[🐧❗]](https://hydra.nixos.org/build/358812083) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.sound-collage)
+- [ ] [split-record](https://hydra.nixos.org/eval/1833364?filter=split-record) @thielema
+  - [[🐧❗]](https://hydra.nixos.org/build/358805547) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.split-record)
+  - [[🐧❗]](https://hydra.nixos.org/build/358812137) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.split-record)
+- [ ] [synthesizer-alsa](https://hydra.nixos.org/eval/1833364?filter=synthesizer-alsa) @thielema
+  - [[🐧❗]](https://hydra.nixos.org/build/358805581) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.synthesizer-alsa)
+  - [[🐧❗]](https://hydra.nixos.org/build/358812685) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.synthesizer-alsa)
+- [ ] [synthesizer-dimensional](https://hydra.nixos.org/eval/1833364?filter=synthesizer-dimensional) @thielema
+  - [[🐧❗]](https://hydra.nixos.org/build/358805569) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.synthesizer-dimensional)
+  - [[🐧❗]](https://hydra.nixos.org/build/358812641) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.synthesizer-dimensional)
+- [ ] [synthesizer-midi](https://hydra.nixos.org/eval/1833364?filter=synthesizer-midi) @thielema
+  - [[🐧❗]](https://hydra.nixos.org/build/358805571) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.synthesizer-midi)
+  - [[🐧❗]](https://hydra.nixos.org/build/358812664) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.synthesizer-midi)
+- [ ] [threadscope](https://hydra.nixos.org/eval/1833364?filter=threadscope) @alexfmpe @maralorn
+  - [[🐧❗]](https://hydra.nixos.org/build/358805640) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.threadscope)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358812883) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.threadscope)
+- [ ] [typerep-map](https://hydra.nixos.org/eval/1833364?filter=typerep-map) @mpscholten
+  - [[🐧❗]](https://hydra.nixos.org/build/358805611) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.typerep-map)
+  - [[🐧✅]](https://hydra.nixos.org/build/358813082) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.typerep-map)
+- [ ] [update-nix-fetchgit](https://hydra.nixos.org/eval/1833364?filter=update-nix-fetchgit) @sorki
+  - [[🐧⏳]](https://hydra.nixos.org/build/358813818) [toplevel](https://hydra.nixos.org/eval/1833364?filter=update-nix-fetchgit)
+  - [[🐧❗]](https://hydra.nixos.org/build/358805617) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.update-nix-fetchgit)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358813219) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.update-nix-fetchgit)
+- [ ] [wuerfelschlange](https://hydra.nixos.org/eval/1833364?filter=wuerfelschlange) @thielema
+  - [[🐧❗]](https://hydra.nixos.org/build/358805598) [haskell.packages.ghc9142](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9142.wuerfelschlange)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358813495) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.wuerfelschlange)
 #### Unmaintained packages with build failure
-<details><summary>8 job(s) </summary>
+<details><summary>27 job(s) </summary>
 
+- [ ] [[🐧❌]](https://hydra.nixos.org/build/358811088) [haskellPackages.polytropos-plugin](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.polytropos-plugin)  ⤴️ 22 | 27
+- [ ] [[🐧❌]](https://hydra.nixos.org/build/358811725) [haskellPackages.scotty](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.scotty)  ⤴️ 11 | 73
+- [ ] [[🐧❌]](https://hydra.nixos.org/build/358809797) [haskellPackages.jwt](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.jwt)  ⤴️ 6 | 34
+- [ ] [[🐧❌]](https://hydra.nixos.org/build/358813660) [haskellPackages.zstd-hs](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.zstd-hs)  ⤴️ 5 | 14
+- [ ] [[🐧❌]](https://hydra.nixos.org/build/358809277) [haskellPackages.hpqtypes](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hpqtypes)  ⤴️ 4 | 6
+- [ ] [[🐧❌]](https://hydra.nixos.org/build/358812946) [haskellPackages.tmp-proc](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.tmp-proc)  ⤴️ 4 | 6
+- [ ] [[🐧❌]](https://hydra.nixos.org/build/358812507) [haskellPackages.streamly-network-tls](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.streamly-network-tls)  ⤴️ 4 | 4
+- [ ] [[🐧❌]](https://hydra.nixos.org/build/358809242) [haskellPackages.hoauth2](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hoauth2)  ⤴️ 3 | 19
+- [ ] [[🐧❌]](https://hydra.nixos.org/build/358811296) [haskellPackages.ptr-peeker](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.ptr-peeker)  ⤴️ 3 | 19
+- [ ] [[🐧❌]](https://hydra.nixos.org/build/358806183) [haskellPackages.aihc-parser](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.aihc-parser)  ⤴️ 3 | 3
+- [ ] [[🐧❌]](https://hydra.nixos.org/build/358809492) [haskellPackages.hstratus-auth](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hstratus-auth)  ⤴️ 3 | 3
+- [ ] [[🐧❌]](https://hydra.nixos.org/build/358808691) [haskellPackages.glue-common](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.glue-common)  ⤴️ 2 | 3
+- [ ] [[🐧❌]](https://hydra.nixos.org/build/358813376) [haskellPackages.warpy](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.warpy)  ⤴️ 2 | 3
+- [ ] [[🐧❌]](https://hydra.nixos.org/build/358809158) [haskellPackages.heni](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.heni)  ⤴️ 2 | 2
+- [ ] [[🐧❌]](https://hydra.nixos.org/build/358810820) [haskellPackages.packstream-bolt](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.packstream-bolt)  ⤴️ 2 | 2
+- [ ] [[🐧❌]](https://hydra.nixos.org/build/358811716) [haskellPackages.salmon-ops](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.salmon-ops)  ⤴️ 2 | 2
+- [ ] [[🐧❌]](https://hydra.nixos.org/build/358812508) [haskellPackages.streamly-network-udp](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.streamly-network-udp)  ⤴️ 2 | 2
+- [ ] [[🐧❌]](https://hydra.nixos.org/build/358809188) [haskellPackages.hinagata-core](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hinagata-core)  ⤴️ 1 | 1
 - [ ] [Cabal_3_18_2_0](https://hydra.nixos.org/eval/1833364?filter=Cabal_3_18_2_0) 
   - [[🐧❌]](https://hydra.nixos.org/build/358805149) [haskell.packages.ghc9103](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9103.Cabal_3_18_2_0)
   - [[🐧✅]](https://hydra.nixos.org/build/358805197) [haskell.packages.ghc9125](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9125.Cabal_3_18_2_0)
@@ -111,22 +256,62 @@
   - [[🐧❌]](https://hydra.nixos.org/build/358805645) [haskell.packages.ghc967](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc967.Cabal_3_18_2_0)
   - [[🐧❌]](https://hydra.nixos.org/build/358805673) [haskell.packages.ghc984](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc984.Cabal_3_18_2_0)
   - [[🐧✅]](https://hydra.nixos.org/build/358805752) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.Cabal_3_18_2_0)
+- [ ] [[🐧❌]](https://hydra.nixos.org/build/358808459) [haskellPackages.genvalidity-sydtest-aeson](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.genvalidity-sydtest-aeson) 
 </details>
 
 #### Unmaintained packages with failed dependency
-<details><summary>27 job(s) </summary>
+<details><summary>128 job(s) </summary>
 
 - [ ] [random](https://hydra.nixos.org/eval/1833364?filter=random)  ⤴️ 3871 | 10367
   - [[🐧⏳]](https://hydra.nixos.org/build/358805705) [haskell.packages.microhs](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.microhs.random)
   - [[🐧✅]](https://hydra.nixos.org/build/358811398) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.random)
   - [[🐧❗]](https://hydra.nixos.org/build/358813776) [pkgsMusl.haskellPackages](https://hydra.nixos.org/eval/1833364?filter=pkgsMusl.haskellPackages.random)
-  - [[🐧⏳]](https://hydra.nixos.org/build/358813772) [pkgsStatic.haskell.packages.native-bignum.ghc948](https://hydra.nixos.org/eval/1833364?filter=pkgsStatic.haskell.packages.native-bignum.ghc948.random)
-  - [[🐧⏳]](https://hydra.nixos.org/build/358813821) [pkgsStatic.haskellPackages](https://hydra.nixos.org/eval/1833364?filter=pkgsStatic.haskellPackages.random)
+  - [[🐧✅]](https://hydra.nixos.org/build/358813772) [pkgsStatic.haskell.packages.native-bignum.ghc948](https://hydra.nixos.org/eval/1833364?filter=pkgsStatic.haskell.packages.native-bignum.ghc948.random)
+  - [[🐧✅]](https://hydra.nixos.org/build/358813821) [pkgsStatic.haskellPackages](https://hydra.nixos.org/eval/1833364?filter=pkgsStatic.haskellPackages.random)
 - [ ] [lens](https://hydra.nixos.org/eval/1833364?filter=lens)  ⤴️ 660 | 2398
   - [[🐧✅]](https://hydra.nixos.org/build/358809958) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.lens)
   - [[🐧❗]](https://hydra.nixos.org/build/358813827) [pkgsMusl.haskellPackages](https://hydra.nixos.org/eval/1833364?filter=pkgsMusl.haskellPackages.lens)
-  - [[🐧⏳]](https://hydra.nixos.org/build/358813764) [pkgsStatic.haskell.packages.native-bignum.ghc948](https://hydra.nixos.org/eval/1833364?filter=pkgsStatic.haskell.packages.native-bignum.ghc948.lens)
-  - [[🐧⏳]](https://hydra.nixos.org/build/358813823) [pkgsStatic.haskellPackages](https://hydra.nixos.org/eval/1833364?filter=pkgsStatic.haskellPackages.lens)
+  - [[🐧✅]](https://hydra.nixos.org/build/358813764) [pkgsStatic.haskell.packages.native-bignum.ghc948](https://hydra.nixos.org/eval/1833364?filter=pkgsStatic.haskell.packages.native-bignum.ghc948.lens)
+  - [[🐧✅]](https://hydra.nixos.org/build/358813823) [pkgsStatic.haskellPackages](https://hydra.nixos.org/eval/1833364?filter=pkgsStatic.haskellPackages.lens)
+- [ ] [microlens](https://hydra.nixos.org/eval/1833364?filter=microlens)  ⤴️ 586 | 1217
+  - [[🐧✅]](https://hydra.nixos.org/build/358810269) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.microlens)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358813729) [pkgsCross.ghcjs.haskell.packages.ghc912](https://hydra.nixos.org/eval/1833364?filter=pkgsCross.ghcjs.haskell.packages.ghc912.microlens)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358813737) [pkgsCross.ghcjs.haskell.packages.ghcHEAD](https://hydra.nixos.org/eval/1833364?filter=pkgsCross.ghcjs.haskell.packages.ghcHEAD.microlens)
+  - [[🐧⏳]](https://hydra.nixos.org/build/358813742) [pkgsCross.ghcjs.haskellPackages](https://hydra.nixos.org/eval/1833364?filter=pkgsCross.ghcjs.haskellPackages.microlens)
+  - [[🐧❗]](https://hydra.nixos.org/build/358813741) [pkgsCross.mingw-ucrt-x86_64.haskell.packages.ghc912](https://hydra.nixos.org/eval/1833364?filter=pkgsCross.mingw-ucrt-x86_64.haskell.packages.ghc912.microlens)
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358813349) [haskellPackages.wai-middleware-static](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.wai-middleware-static)  ⤴️ 5 | 21
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358807659) [haskellPackages.dataframe-parquet](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.dataframe-parquet)  ⤴️ 4 | 13
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811078) [haskellPackages.polytropos-dhall](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.polytropos-dhall)  ⤴️ 4 | 6
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358810940) [haskellPackages.penelope-core](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.penelope-core)  ⤴️ 3 | 7
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358808388) [haskellPackages.gachi-schema](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.gachi-schema)  ⤴️ 3 | 5
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358808852) [haskellPackages.google-cloud-common](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.google-cloud-common)  ⤴️ 3 | 4
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811157) [haskellPackages.postgresql-types-algebra](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.postgresql-types-algebra)  ⤴️ 2 | 17
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358809802) [haskellPackages.kansas-comet](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.kansas-comet)  ⤴️ 2 | 7
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358807670) [haskellPackages.dataframe-lazy](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.dataframe-lazy)  ⤴️ 2 | 4
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358808389) [haskellPackages.gachi-scaffold](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.gachi-scaffold)  ⤴️ 2 | 4
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358813398) [haskellPackages.web-rep](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.web-rep)  ⤴️ 2 | 4
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358806237) [haskellPackages.aihc-resolve](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.aihc-resolve)  ⤴️ 2 | 2
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811166) [haskellPackages.postgresql-types](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.postgresql-types)  ⤴️ 1 | 16
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358810979) [haskellPackages.penelope-effects](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.penelope-effects)  ⤴️ 1 | 5
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358806981) [haskellPackages.blank-canvas](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.blank-canvas)  ⤴️ 1 | 4
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358807683) [haskellPackages.dataframe-parquet-th](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.dataframe-parquet-th)  ⤴️ 1 | 3
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358808393) [haskellPackages.gachi-sync](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.gachi-sync)  ⤴️ 1 | 3
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811220) [haskellPackages.prettychart](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.prettychart)  ⤴️ 1 | 2
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358806238) [haskellPackages.aihc-tc](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.aihc-tc)  ⤴️ 1 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358806949) [haskellPackages.bolty](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.bolty)  ⤴️ 1 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358807526) [haskellPackages.consumers](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.consumers)  ⤴️ 1 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358808440) [haskellPackages.genvalidity-dirforest](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.genvalidity-dirforest)  ⤴️ 1 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358808715) [haskellPackages.glue-core](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.glue-core)  ⤴️ 1 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358809524) [haskellPackages.hstratus-drive](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hstratus-drive)  ⤴️ 1 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358809536) [haskellPackages.hstratus-notes](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hstratus-notes)  ⤴️ 1 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811090) [haskellPackages.polytropos-aeson](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.polytropos-aeson)  ⤴️ 1 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811140) [haskellPackages.polytropos-openapi3](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.polytropos-openapi3)  ⤴️ 1 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811676) [haskellPackages.roon-api](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.roon-api)  ⤴️ 1 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811740) [haskellPackages.salmon-ops-recipes](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.salmon-ops-recipes)  ⤴️ 1 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358812506) [haskellPackages.streamly-http-tls](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.streamly-http-tls)  ⤴️ 1 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358812519) [haskellPackages.streamly-websockets-tls](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.streamly-websockets-tls)  ⤴️ 1 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358813377) [haskellPackages.warpy-server](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.warpy-server)  ⤴️ 1 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811184) [haskellPackages.postgresql-simple-postgresql-types](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.postgresql-simple-postgresql-types)  ⤴️ 0 | 14
 - [ ] [hoogle](https://hydra.nixos.org/eval/1833364?filter=hoogle)  ⤴️ 0 | 6
   - [[🐧❗]](https://hydra.nixos.org/build/358805249) [haskell.packages.ghc9103](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9103.hoogle)
   - [[🐧⏳]](https://hydra.nixos.org/build/358805206) [haskell.packages.ghc9125](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9125.hoogle)
@@ -135,6 +320,20 @@
   - [[🐧❗]](https://hydra.nixos.org/build/358806205) [haskell.packages.ghc967](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc967.hoogle)
   - [[🐧❗]](https://hydra.nixos.org/build/358806192) [haskell.packages.ghc984](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc984.hoogle)
   - [[🐧⏳]](https://hydra.nixos.org/build/358809251) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hoogle)
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358810941) [haskellPackages.penelope-static](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.penelope-static)  ⤴️ 0 | 4
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811156) [haskellPackages.polytropos-profunctors](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.polytropos-profunctors)  ⤴️ 0 | 4
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358808041) [haskellPackages.ema](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.ema)  ⤴️ 0 | 3
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358807762) [haskellPackages.dataframe](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.dataframe)  ⤴️ 0 | 2
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358809501) [haskellPackages.hspec-tmp-proc](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hspec-tmp-proc)  ⤴️ 0 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358809874) [haskellPackages.kubernetes-api-client](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.kubernetes-api-client)  ⤴️ 0 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811025) [haskellPackages.perf](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.perf)  ⤴️ 0 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811728) [haskellPackages.scotty-tls](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.scotty-tls)  ⤴️ 0 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358812950) [haskellPackages.tmp-proc-postgres](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.tmp-proc-postgres)  ⤴️ 0 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358813015) [haskellPackages.tmp-proc-redis](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.tmp-proc-redis)  ⤴️ 0 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358813341) [haskellPackages.uniform-webserver](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.uniform-webserver)  ⤴️ 0 | 1
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358806243) [haskellPackages.aihc](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.aihc) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358806916) [haskellPackages.bindings-directfb](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.bindings-directfb) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358806952) [haskellPackages.bolty-streamly](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.bolty-streamly) 
 - [ ] [cabal2nix-unstable](https://hydra.nixos.org/eval/1833364?filter=cabal2nix-unstable) 
   - [[🐧❗]](https://hydra.nixos.org/build/358805246) [haskell.packages.ghc9103](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9103.cabal2nix-unstable)
   - [[🐧⏳]](https://hydra.nixos.org/build/358805217) [haskell.packages.ghc9125](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc9125.cabal2nix-unstable)
@@ -143,6 +342,54 @@
   - [[🐧❗]](https://hydra.nixos.org/build/358805989) [haskell.packages.ghc967](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc967.cabal2nix-unstable)
   - [[🐧❗]](https://hydra.nixos.org/build/358806132) [haskell.packages.ghc984](https://hydra.nixos.org/eval/1833364?filter=haskell.packages.ghc984.cabal2nix-unstable)
   - [[🐧⏳]](https://hydra.nixos.org/build/358807162) [haskellPackages](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.cabal2nix-unstable)
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358807257) [haskellPackages.claferwiki](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.claferwiki) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358807535) [haskellPackages.consumers-metrics-prometheus](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.consumers-metrics-prometheus) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358807717) [haskellPackages.cursor-dirforest-gen](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.cursor-dirforest-gen) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358807682) [haskellPackages.dataframe-huggingface](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.dataframe-huggingface) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358807764) [haskellPackages.devforms](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.devforms) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358807783) [haskellPackages.diagrams-canvas](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.diagrams-canvas) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358808103) [haskellPackages.effectful-streamly-http-tls](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.effectful-streamly-http-tls) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358808086) [haskellPackages.effectful-websockets-tls](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.effectful-websockets-tls) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358808219) [haskellPackages.filter-logger](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.filter-logger) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358808399) [haskellPackages.gachi-plan](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.gachi-plan) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358808531) [haskellPackages.genvalidity-mergeless](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.genvalidity-mergeless) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358808625) [haskellPackages.github-app-token](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.github-app-token) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358808734) [haskellPackages.glue-prometheus](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.glue-prometheus) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358808658) [haskellPackages.gmail-simple](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.gmail-simple) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358808858) [haskellPackages.google-cloud-compute](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.google-cloud-compute) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358808861) [haskellPackages.google-cloud-logging](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.google-cloud-logging) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358808854) [haskellPackages.google-cloud-storage](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.google-cloud-storage) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358809075) [haskellPackages.haskoin-store](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.haskoin-store) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358809194) [haskellPackages.heni-cli](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.heni-cli) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358809219) [haskellPackages.heni-hspec](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.heni-hspec) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358809207) [haskellPackages.heni-tasty](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.heni-tasty) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358809220) [haskellPackages.hinagata-cli](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hinagata-cli) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358809191) [haskellPackages.hinagata-postgres](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hinagata-postgres) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358809327) [haskellPackages.hpqtypes-effectful](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hpqtypes-effectful) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358809279) [haskellPackages.hpqtypes-extras](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hpqtypes-extras) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358809586) [haskellPackages.hstratus](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.hstratus) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358810287) [haskellPackages.mergeless-persistent](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.mergeless-persistent) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811089) [haskellPackages.polytropos-beam](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.polytropos-beam) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811075) [haskellPackages.polytropos-cassava](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.polytropos-cassava) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811076) [haskellPackages.polytropos-cbor](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.polytropos-cbor) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811085) [haskellPackages.polytropos-docrecords](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.polytropos-docrecords) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811080) [haskellPackages.polytropos-generics](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.polytropos-generics) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811100) [haskellPackages.polytropos-hasql](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.polytropos-hasql) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811126) [haskellPackages.polytropos-lens](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.polytropos-lens) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811141) [haskellPackages.polytropos-mcp](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.polytropos-mcp) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811113) [haskellPackages.polytropos-microlens](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.polytropos-microlens) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811086) [haskellPackages.polytropos-optics](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.polytropos-optics) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811087) [haskellPackages.polytropos-persistent](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.polytropos-persistent) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811099) [haskellPackages.polytropos-quickcheck](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.polytropos-quickcheck) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811091) [haskellPackages.polytropos-reader-soup](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.polytropos-reader-soup) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811697) [haskellPackages.roon-mcp](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.roon-mcp) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811780) [haskellPackages.salmon-apps](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.salmon-apps) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358811801) [haskellPackages.scotty-form](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.scotty-form) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358812050) [haskellPackages.smirk-penelope](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.smirk-penelope) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358812603) [haskellPackages.sydtest-mutation](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.sydtest-mutation) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358812973) [haskellPackages.tmp-proc-rabbitmq](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.tmp-proc-rabbitmq) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358813312) [haskellPackages.vega-view](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.vega-view) 
+- [ ] [[🐧❗]](https://hydra.nixos.org/build/358813351) [haskellPackages.wai-middleware-delegate](https://hydra.nixos.org/eval/1833364?filter=haskellPackages.wai-middleware-delegate) 
 </details>
 
 #### Top 50 broken packages, sorted by number of reverse dependencies
