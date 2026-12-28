@@ -1,5 +1,5 @@
 ### [haskell-updates build report from hydra](https://hydra.nixos.org/jobset/nixpkgs/haskell-updates)
-*evaluation [1833364](https://hydra.nixos.org/eval/1833364) of nixpkgs commit [39ace22](https://github.com/NixOS/nixpkgs/commits/39ace2284c09af6e6dbf7a6324b05370247d13df) as of 2026-12-27 21:59 UTC*
+*evaluation [1833364](https://hydra.nixos.org/eval/1833364) of nixpkgs commit [39ace22](https://github.com/NixOS/nixpkgs/commits/39ace2284c09af6e6dbf7a6324b05370247d13df) as of 2026-12-28 05:25 UTC*
 
 🔴 **Branch not mergeable**
   * Too many outstanding jobs on x86_64-linux.
